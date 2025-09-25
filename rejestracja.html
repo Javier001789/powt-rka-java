@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="styl.css">
+    
+    <title>Rejestracja</title>
+</head>
+
+<body>
+    
+    <header>
+        <h1>Formularz rejestracyjny konferencji <b><i>Nasze Kwiaty</i></b></h1>
+    </header>
+    
+    <main>
+       
+        <form action="">
+            
+            <section id="blok-1">
+                <h2>Dane osobowe</h2>
+                <input type="text" placeholder="Wpisz imię..." class="form-input" required>
+                <input type="text" placeholder="Wpisz nazwisko..." class="form-input" required>
+                <input type="button" value="Następna karta" onclick="hideAndShowFirstSection('block-1' , 'block-2')">
+            </section>
+            
+            <section id="blok-2">
+                <h2>Dane kontaktowe</h2>
+                <input type="email" placeholder="Twój e-mail..." class="form-input">
+                <input type="tel" placeholder="Twój numer telefonu..." class="form-input">
+                <input type="button" value="Następna karta" onclick="hideAndShowFirstSection('block-2' , 'block-3')">
+            </section>
+            
+            <section id="blok-3">
+                <h2>Hasło do logowania</h2>
+                <input type="password" placeholder="Podaj hasło" class="form-input">
+                <input type="password" placeholder="Powtórz hasło" class="form-input">
+                <input type="button" value="Zatwierdź" onclick="">
+            </section>
+        </form>
+    </main>
+    
+    <footer>
+        <video src="motyl.mp4" controls>Przeglądarka nie obsługuje tego formatu</video>
+    </footer>
+    
+    <footer>
+        <h3>Plan konferencji</h3>
+        <table>
+            <tr>
+                <td>9:00 - 12:00</td>
+                <td>Pielęgnacja roślin</td>
+            </tr>
+            <tr>
+                <td>13:00 - 15:00</td>
+                <td>Targi kwiatowe</td>
+            </tr>
+        </table>
+    </footer>
+    
+    <footer>
+        <p><a href="https://kwiaty./pl">Internetowa kwiaciarnia</a></p>
+    </footer>
+    
+    <footer>
+        <p>Formularz wykonał: Yura popelov </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+
+</html>
